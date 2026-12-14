@@ -8,4 +8,5 @@ https://github.com/afjal4/neural-representations-drp
 This January we plan to present 2 posters
 - "The Finite Sections Method, and applications"
 - "Using Physics Informed Methods for Reliable DMD
+
 *Resources for the DMD Project can be found in this repo, under folder DMD/*
